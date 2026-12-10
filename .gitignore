@@ -1,0 +1,23 @@
+# Secrets
+config.json
+.env
+.env.*
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+*.egg-info/
+
+# Streamlit local secrets
+.streamlit/secrets.toml
+
+# Editors / OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
